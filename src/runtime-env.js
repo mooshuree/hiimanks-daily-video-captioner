@@ -24,7 +24,7 @@ export const FFMPEG_TIMEOUT_MS = readPositiveMs(
 
 export const MAX_DOWNLOAD_BYTES = readPositiveMs(
   'MAX_DOWNLOAD_BYTES',
-  500 * 1024 * 1024,
+  1024 * 1024 * 1024,
 );
 
 const preset = process.env.FFMPEG_PRESET?.trim();

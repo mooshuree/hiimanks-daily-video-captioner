@@ -16,6 +16,7 @@ services:
       CONFIG_PATH: "/app/config.json"
       VIDEOS_DIR: "/app/videos"
       TMP_DIR: "/app/tmp"
+      MAX_DOWNLOAD_BYTES: "1073741824"
       # Large clips: full re-encode — allow long download/encode (optional overrides)
       # DOWNLOAD_TIMEOUT_MS: "1800000"
       # FFMPEG_TIMEOUT_MS: "3600000"

@@ -7,6 +7,7 @@ services:
       PORT: "3647"
       PUBLIC_BASE_URL: "http://localhost:3647"
       CONFIG_PATH: "/app/config.json"
+      MAX_DOWNLOAD_BYTES: "1073741824"
     volumes:
       - ./config.json:/app/config.json:ro
       - ./output:/app/output
